@@ -141,9 +141,12 @@ export default function IeltsListeningCBT() {
 
             if (resData.listening) {
                 setTestData(resData.listening);
+            } else if (resData.error) {
+                alert("Generation failed: " + resData.error);
+                console.error("API Error Response:", resData.error);
             } else {
                 alert("Generation failed. Invalid JSON structure returned.");
-                console.error(resData);
+                console.error("Invalid Response:", resData);
             }
         } catch (err: any) {
             alert("API Error. " + err.message);

@@ -1,8 +1,9 @@
 "use client";
 
 import Link from 'next/link';
+import Image from 'next/image';
 import { usePathname } from 'next/navigation';
-import { Target, Menu, X } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 
@@ -21,8 +22,8 @@ export default function Navbar() {
         <header className="sticky top-0 z-50 w-full border-b border-border bg-background/80 backdrop-blur-md">
             <div className="container mx-auto px-4 lg:px-8 h-16 flex items-center justify-between">
                 <Link href="/" className="flex items-center space-x-2 group">
-                    <div className="bg-primary p-1.5 rounded-lg text-primary-foreground group-hover:scale-110 transition-transform">
-                        <Target size={20} />
+                    <div className="relative w-8 h-8 group-hover:scale-110 transition-transform">
+                        <Image src="/logo.png" alt="PrepAI Logo" fill className="object-contain drop-shadow-sm" priority />
                     </div>
                     <span className="font-bold text-xl tracking-tight bg-clip-text text-transparent bg-gradient-to-r from-foreground to-foreground/70">
                         PrepAI

@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Target } from 'lucide-react';
+import Image from 'next/image';
 
 export default function Footer() {
     return (
@@ -8,8 +8,8 @@ export default function Footer() {
                 <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
                     <div className="space-y-4">
                         <Link href="/" className="flex items-center space-x-2">
-                            <div className="bg-primary p-1 rounded-md text-primary-foreground">
-                                <Target size={18} />
+                            <div className="relative w-7 h-7">
+                                <Image src="/logo.png" alt="PrepAI Logo" fill className="object-contain drop-shadow-sm" />
                             </div>
                             <span className="font-bold text-lg">PrepAI</span>
                         </Link>
